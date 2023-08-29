@@ -6,4 +6,4 @@ KU Polls Project documents.
 
 Project Iterations
 
-* [[Iteration1]]
+* [[Iteration 1 Plan]]
