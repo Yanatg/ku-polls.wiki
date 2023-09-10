@@ -26,4 +26,4 @@ Another objective is to externalize data for security and portability.
 
 
 ## Tasks
-All tasks were recorded on the [Project Board for Iteration 2](https://github.com/users/Yanatg/projects/1/views/2?filterQuery=iteration+1)
+All tasks were recorded on the [Project Board for Iteration 2](https://github.com/users/Yanatg/projects/1/views/3)
