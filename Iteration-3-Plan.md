@@ -1,7 +1,5 @@
 ## Goal
-The objective of this iteration is to add an end date to polls, improve the navigation and page layout, and add some useful methods so that views can query a poll using methods instead of testing attributes directly.
-Another objective is to externalize data for security and portability.
-
+The goal of this iteration is to implement the user authentication. Only authenticated user is able to vote. Visiter can see only the result.
 
 ## Features
 1. User accounts and ability for users to login and logout.
