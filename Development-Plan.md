@@ -41,6 +41,13 @@ At the start of each iteration, the project pland and project requirements are r
 |:---------:|-----------|
 |     1     | Application displays a list of active polls and allows voting on each poll. |
 |           | Application shows total "votes" for each choice in a poll. The results are persistent across restarts. |
+|     2     | Ensuring polls date are closed after the specified date (Model Modification). |
+|           | Modify the admin page to enable administrators to edit poll choices and modify ending dates. |
+|           | Implement the configuration decoupling to allow administrators to configure server variables. |
+|     3     | Develop a web application using Django where users can log in with valid credentials. This involves setting up the authentication system and migrating the necessary database changes. |
+|           | Implement an authentication mixin to ensure that only authenticated users can access and use the voting functionality within the application. |
+|           | Enhance the admin page to allow administrators to create, edit, and delete user credentials. This involves modifying the Django admin interface to provide user management capabilities. |
+|           | Improve the overall user interface (UI) and user experience (UX) of the application to make it more user-friendly and visually appealing. |
 
 ## Technology and Tools
 
