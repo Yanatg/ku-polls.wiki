@@ -3,26 +3,22 @@ The objective of this iteration is to produce a good quality app that others can
 
 ## Features
 1. List of polls displays all published polls, not just newest polls. Polls are sorted by date, from newest to oldest.
+2. Administrators can install the application easily and apply the data fixture according to this repository.
 
 ## Milestone
-
-1. **Authentication Implementation and Database Migration:**
-   Develop a web application using Django where users can log in with valid credentials. This involves setting up the authentication system and migrating the necessary database changes.
-
-2. **Authentication Mixin for Voting:**
-   Implement an authentication mixin to ensure that only authenticated users can access and use the voting functionality within the application.
-
-3. **Admin Page Enhancement for User Management:**
-   Enhance the admin page to allow administrators to create, edit, and delete user credentials. This involves modifying the Django admin interface to provide user management capabilities.
-
-4. **User Interface and User Experience Enhancement:**
-   Improve the overall user interface (UI) and user experience (UX) of the application to make it more user-friendly and visually appealing.
+1. **The web is ready to be deployed:**
+   complete the iteration4 with the project that deployable.
+2. **Code cleanup:**
+   use flake8 to review the code, ensure that there is no coding issues.
+3. **Provide installation guide:**
+   create a Markdown file `Installation.md` containing instructions for how to install and configure your app.
 
 
 ## Acceptance Criteria
-1. Only authenticated user can login and can vote only one choice for each question.(The choice is changeable)
-2. The application pass all the tests.
+1. The installation from the instruction provided in the repository works correctly.
+2. Data fixture can be apply to the database.
+3. The website display all polls questions(not only the newest).
 
 
 ## Tasks
-All tasks were recorded on the [Project Board for Iteration 3](https://github.com/users/Yanatg/projects/1/views/3)
+All tasks were recorded on the [Project Board for Iteration 4](https://github.com/users/Yanatg/projects/1/views/4)
