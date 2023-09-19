@@ -12,7 +12,6 @@ The goal of this iteration is to implement the user authentication. Only authent
 
 
 ## Milestone
-Certainly! Here's a rephrased version of your application development tasks:
 
 1. **Authentication Implementation and Database Migration:**
    Develop a web application using Django where users can log in with valid credentials. This involves setting up the authentication system and migrating the necessary database changes.
