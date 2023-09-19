@@ -32,4 +32,4 @@ The goal of this iteration is to implement the user authentication. Only authent
 
 
 ## Tasks
-All tasks were recorded on the [Project Board for Iteration 3](https://github.com/users/Yanatg/projects/1/views/3)
+All tasks were recorded on the [Project Board for Iteration 3](https://github.com/users/Yanatg/projects/1/views/4)
