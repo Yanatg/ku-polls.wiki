@@ -48,6 +48,9 @@ At the start of each iteration, the project pland and project requirements are r
 |           | Implement an authentication mixin to ensure that only authenticated users can access and use the voting functionality within the application. |
 |           | Enhance the admin page to allow administrators to create, edit, and delete user credentials. This involves modifying the Django admin interface to provide user management capabilities. |
 |           | Improve the overall user interface (UI) and user experience (UX) of the application to make it more user-friendly and visually appealing. |
+|     4     | complete the iteration4 with the project that deployable. |
+|           | use flake8 to review the code, ensure that there is no coding issues. |
+|           | create a Markdown file `Installation.md` containing instructions for how to install and configure your app. |
 
 ## Technology and Tools
 
